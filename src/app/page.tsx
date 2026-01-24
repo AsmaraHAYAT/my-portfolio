@@ -5,7 +5,7 @@ export default function Home() {
     <div className="flex flex-col items-center justify-center text-center py-16 px-4">
       {/* Profile Image */}
       <Image
-        src="/profile.jpg"
+        src="/img.jpg"
         alt="Asmara Profile"
         width={180}
         height={180}

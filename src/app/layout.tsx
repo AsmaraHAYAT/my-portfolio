@@ -20,7 +20,7 @@ export default function RootLayout({
           {/* Left side - Image and Name */}
           <div className="flex items-center space-x-3">
             <Image
-              src="/profile.jpg"
+              src="/img.jpg"
               alt="Asmara Profile"
               width={45}
               height={45}
