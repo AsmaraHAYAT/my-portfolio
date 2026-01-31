@@ -14,14 +14,14 @@ export default function Home() {
       />
 
       {/* Name */}
-      <h1 className="text-3xl font-bold text-gray-800 mt-6">Asmara</h1>
+      <h1 className="text-3xl font-bold text-gray-900 mt-8">Asmara</h1>
 
       {/* Short Bio */}
       <p className="text-gray-600 max-w-md mt-3">
         I’m a passionate Front-End Developer who loves creating modern, user-friendly,
         and visually appealing websites using
-        <span className="font-semibold text-blue-600"> Next.js</span> and
-        <span className="font-semibold text-pink-500"> TailwindCSS</span>.
+        <span className="font-bold text-blue-600"> Next.js</span> and
+        <span className="font-bold text-pink-500"> TailwindCSS</span>.
       </p>
 
       {/* Button */}
